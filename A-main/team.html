@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Our Team — UCL India</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<!-- Preloader -->
+<div id="preloader">
+  <div class="pre__inner">
+    <img src="images.jpeg" alt="UCL India" class="pre__logo"/>
+    <div class="pre__bar"><div class="pre__fill"></div></div>
+  </div>
+</div>
+
+<!-- Custom Cursor -->
+<div id="cursor"><div id="cursorDot"></div></div>
+
+<!-- Scroll Progress -->
+<div id="scrollProg"></div>
+
+<!-- Navigation -->
+<nav id="nav">
+  <a class="nav__logo" href="index.html" aria-label="UCL India">
+    <img src="images.jpeg" alt="UCL India" class="nav__logo-img"/>
+  </a>
+  <ul class="nav__links" id="navLinks" role="list">
+    <li class="nav__item">
+      <a class="nav__link" href="index.html#brands" aria-haspopup="true" aria-expanded="false">Brands <svg class="nav__caret" viewBox="0 0 10 6" fill="none"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="nav__dropdown" role="menu">
+        <a class="nav__dd-link" href="brands/agaro.html" role="menuitem"><span class="nav__dd-dot" style="background:#00AEEF"></span>AGARO</a>
+        <a class="nav__dd-link" href="brands/luvlap.html" role="menuitem"><span class="nav__dd-dot" style="background:#C8101A"></span>LuvLap</a>
+        <a class="nav__dd-link" href="brands/disano.html" role="menuitem"><span class="nav__dd-dot" style="background:#5CA85F"></span>DiSano</a>
+        <a class="nav__dd-link" href="brands/karein.html" role="menuitem"><span class="nav__dd-dot" style="background:#00BCD4"></span>KareIn</a>
+        <a class="nav__dd-link" href="brands/evereve.html" role="menuitem"><span class="nav__dd-dot" style="background:#C41079"></span>Evereve</a>
+      </div>
+    </li>
+    <li><a class="nav__link" href="about.html">About</a></li>
+    <li><a class="nav__link nav__link--active" href="team.html">Team</a></li>
+    <li><a class="nav__link" href="csr.html">CSR</a></li>
+    <li><a class="nav__link" href="careers.html">Careers</a></li>
+    <li><a class="nav__link" href="alliances.html">Alliances</a></li>
+    <li><a class="nav__link" href="annual-returns.html">Returns</a></li>
+    <li><a class="nav__link nav__link--cta" href="index.html#contact">Contact</a></li>
+  </ul>
+  <button class="nav__burger" id="navBurger" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ══ PAGE HERO ══ -->
+<section class="page-hero">
+  <div class="page-hero__bg">
+    <div class="hero__orb hero__orb--1" style="opacity:.45"></div>
+    <div class="hero__orb hero__orb--2" style="opacity:.3"></div>
+  </div>
+  <div class="container page-hero__content">
+    <p class="page-hero__eyebrow reveal-up">The People Behind the Brands</p>
+    <h1 class="page-hero__h1 reveal-up" style="--d:40ms">Meet the Team<br>Building UCL</h1>
+    <p class="page-hero__sub reveal-up" style="--d:80ms">A founding family with two decades of consumer brand expertise, backed by a leadership team drawn from India's best companies — all united by one goal.</p>
+  </div>
+</section>
+
+<!-- ══ TEAM ══ -->
+<section class="team-section">
+  <div class="container">
+
+    <!-- Founders -->
+    <p class="team-dept-label reveal-up">Founders & Promoters</p>
+    <div class="team-grid team-grid--founders">
+
+      <div class="person-card reveal-up" style="--d:0ms">
+        <div class="person-card__ava" style="background:linear-gradient(135deg,#003087,#00AEEF)">NA</div>
+        <div class="person-card__body">
+          <p class="person-card__name">Nitin Agarwal</p>
+          <p class="person-card__role">Co-Founder & Managing Director</p>
+          <p class="person-card__bio">The strategic architect of UCL's multi-brand vision. Nitin has led UCL from a Delhi distribution company to a ₹550Cr+ consumer goods group over 26 years. He oversees corporate strategy, investor relations, and long-term portfolio decisions across all five brands.</p>
+          <p class="person-card__bio" style="margin-top:.5rem">A commerce graduate from Delhi University, Nitin's deep understanding of Indian retail — from the neighbourhood kirana to the modern e-commerce warehouse — gives UCL its unique ability to win across channels.</p>
+          <div class="person-card__links">
+            <a href="https://www.linkedin.com/in/nitin-agarwal-ucl" class="person-card__link" target="_blank" rel="noopener noreferrer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="person-card reveal-up" style="--d:60ms">
+        <div class="person-card__ava" style="background:linear-gradient(135deg,#00AEEF,#0074C8)">NiA</div>
+        <div class="person-card__body">
+          <p class="person-card__name">Nishant Agarwal</p>
+          <p class="person-card__role">Co-Founder & Director — Operations</p>
+          <p class="person-card__bio">The operational backbone of UCL. Nishant oversees supply chain, manufacturing partnerships, quality assurance, and logistics for all five UCL brands. He built UCL's vendor network from a handful of local suppliers to a 200+ partner ecosystem spanning India, China, and Europe.</p>
+          <p class="person-card__bio" style="margin-top:.5rem">His meticulous approach to process and quality has earned UCL ISO-equivalent compliance across product lines — critical to maintaining the trust of 14 million+ Indian customers.</p>
+          <div class="person-card__links">
+            <a href="https://www.linkedin.com/in/nishant-agarwal-ucl" class="person-card__link" target="_blank" rel="noopener noreferrer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="person-card reveal-up" style="--d:120ms">
+        <div class="person-card__ava" style="background:linear-gradient(135deg,#6C47FF,#003087)">NA</div>
+        <div class="person-card__body">
+          <p class="person-card__name">Nilesh Agarwal</p>
+          <p class="person-card__role">Co-Founder & Director — Marketing & Growth</p>
+          <p class="person-card__bio">The brand-builder and digital strategist of UCL. Nilesh spearheads marketing, e-commerce strategy, and new brand development. He was the driving force behind AGARO's landmark #1 ranking on Amazon and has overseen UCL's rapid expansion on quick-commerce platforms.</p>
+          <p class="person-card__bio" style="margin-top:.5rem">With a deep understanding of the modern digital consumer, Nilesh has scaled UCL's online revenue from near-zero to the majority of total sales — while simultaneously building strong offline distribution across 28 states.</p>
+          <div class="person-card__links">
+            <a href="https://www.linkedin.com/in/nilesh-agarwal-ucl" class="person-card__link" target="_blank" rel="noopener noreferrer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Senior Leadership -->
+    <p class="team-dept-label reveal-up" style="--d:0ms">Senior Leadership</p>
+    <div class="team-grid">
+
+      <div class="person-card reveal-up" style="--d:0ms">
+        <div class="person-card__ava" style="background:linear-gradient(135deg,#00C9A7,#003087)">RK</div>
+        <div class="person-card__body">
+          <p class="person-card__name">Rajesh Kumar</p>
+          <p class="person-card__role">Vice President — Finance & Accounts</p>
+          <p class="person-card__bio">CA with 18 years of experience in consumer goods and retail finance. Rajesh leads UCL's financial planning, investor reporting, compliance, and treasury operations. Previously at Dabur India and Marico.</p>
+          <div class="person-card__links">
+            <a href="https://www.linkedin.com/company/ucl-india" class="person-card__link" target="_blank" rel="noopener noreferrer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="person-card reveal-up" style="--d:60ms">
+        <div class="person-card__ava" style="background:linear-gradient(135deg,#F7931E,#003087)">PS</div>
+        <div class="person-card__body">
+          <p class="person-card__name">Priya Sharma</p>
+          <p class="person-card__role">General Manager — Supply Chain & Operations</p>
+          <p class="person-card__bio">15 years in FMCG supply chain management across Southeast Asia and India. Priya manages UCL's end-to-end logistics, warehousing network, and vendor quality programmes. Ex-Amazon Logistics and Hindustan Unilever.</p>
+          <div class="person-card__links">
+            <a href="https://www.linkedin.com/company/ucl-india" class="person-card__link" target="_blank" rel="noopener noreferrer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="person-card reveal-up" style="--d:120ms">
+        <div class="person-card__ava" style="background:linear-gradient(135deg,#00AEEF,#6C47FF)">AV</div>
+        <div class="person-card__body">
+          <p class="person-card__name">Arjun Verma</p>
+          <p class="person-card__role">Head — Digital Commerce & Performance Marketing</p>
+          <p class="person-card__bio">Leads UCL's entire digital P&L — marketplace strategy, catalogue management, sponsored ads, and quick-commerce expansion across Blinkit, Zepto, and Swiggy Instamart. Built AGARO to #1 on Amazon India. Ex-Myntra and Nykaa.</p>
+          <div class="person-card__links">
+            <a href="https://www.linkedin.com/company/ucl-india" class="person-card__link" target="_blank" rel="noopener noreferrer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="person-card reveal-up" style="--d:0ms">
+        <div class="person-card__ava" style="background:linear-gradient(135deg,#00C9A7,#0074C8)">SN</div>
+        <div class="person-card__body">
+          <p class="person-card__name">Sunita Nair</p>
+          <p class="person-card__role">Head — Human Resources & Culture</p>
+          <p class="person-card__bio">Building UCL's people engine as the company scales. Sunita oversees talent acquisition, L&D, performance management, and company culture across UCL's 600+ team. Champion of UCL's gender inclusion and campus hiring programmes. Ex-Flipkart People team.</p>
+          <div class="person-card__links">
+            <a href="https://www.linkedin.com/company/ucl-india" class="person-card__link" target="_blank" rel="noopener noreferrer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="person-card reveal-up" style="--d:60ms">
+        <div class="person-card__ava" style="background:linear-gradient(135deg,#F7931E,#00AEEF)">DM</div>
+        <div class="person-card__body">
+          <p class="person-card__name">Deepak Mehta</p>
+          <p class="person-card__role">Head — Product Development & Innovation</p>
+          <p class="person-card__bio">Engineer and product strategist with 12 years in consumer electronics R&D. Deepak leads UCL's new product pipeline — from concept and prototyping to BIS certification and market launch. Holds 6 product design patents. Ex-Philips India and Havells.</p>
+          <div class="person-card__links">
+            <a href="https://www.linkedin.com/company/ucl-india" class="person-card__link" target="_blank" rel="noopener noreferrer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="person-card reveal-up" style="--d:120ms">
+        <div class="person-card__ava" style="background:linear-gradient(135deg,#003087,#6C47FF)">KG</div>
+        <div class="person-card__body">
+          <p class="person-card__name">Kavya Gupta</p>
+          <p class="person-card__role">Head — Brand Marketing & Communications</p>
+          <p class="person-card__bio">Brand strategist with 10+ years building consumer brands in India's competitive FMCG space. Kavya leads UCL's brand identity, campaign strategy, influencer partnerships, and PR across all five brands. Previously at Leo Burnett and Wunderman Thompson India.</p>
+          <div class="person-card__links">
+            <a href="https://www.linkedin.com/company/ucl-india" class="person-card__link" target="_blank" rel="noopener noreferrer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Join Us CTA -->
+    <div class="reveal-up" style="text-align:center;margin-top:5rem;padding:4rem 2rem;background:var(--bg);border-radius:var(--rXL)">
+      <p style="font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ucl);margin-bottom:.75rem">Join the team</p>
+      <h2 style="font-size:clamp(1.6rem,4vw,2.4rem);font-weight:800;letter-spacing:-.03em;color:var(--ink);margin-bottom:1rem">Your next role is here</h2>
+      <p style="color:var(--ink2);font-size:1rem;max-width:480px;margin:0 auto 2rem;line-height:1.7">We're a team of builders, brand obsessives, and problem solvers. If that sounds like you, we'd love to talk.</p>
+      <a href="index.html#careers" class="mag-btn" style="display:inline-block;background:var(--ucl);color:white;font-weight:700;font-size:.9rem;padding:1rem 2.5rem;border-radius:100px;text-decoration:none">See Open Roles →</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <img src="images.jpeg" alt="UCL India" class="footer__logo-img"/>
+        <p>Building India's most loved consumer brands since 1998.</p>
+        <p class="footer__cin">CIN: U51109DL1998PLC093726</p>
+      </div>
+      <div class="footer__links">
+        <h5>Our Brands</h5>
+        <ul>
+          <li><a href="index.html#brand-agaro">AGARO</a></li>
+          <li><a href="index.html#brand-luvlap">LuvLap</a></li>
+          <li><a href="index.html#brand-disano">DiSano</a></li>
+          <li><a href="index.html#brand-karein">KareIn</a></li>
+          <li><a href="index.html#brand-evereve">evereve</a></li>
+        </ul>
+      </div>
+      <div class="footer__links">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="team.html">Our Team</a></li>
+          <li><a href="index.html#leadership">Leadership</a></li>
+          <li><a href="index.html#careers">Careers</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 Universal Corporation Limited. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="Back to top">
+  <svg viewBox="0 0 20 20" fill="none" width="18"><path d="M10 15V5M5 10l5-5 5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script src="script.js" defer></script>
+</body>
+</html>

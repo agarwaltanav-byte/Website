@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>UCL India — Building India's Most Loved Brands</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- Preloader -->
+<div id="preloader">
+  <div class="pre__inner">
+    <img src="images.jpeg" alt="UCL India" class="pre__logo"/>
+    <div class="pre__bar"><div class="pre__fill"></div></div>
+  </div>
+</div>
+
+<!-- Custom Cursor -->
+<div id="cursor"><div id="cursorDot"></div></div>
+
+<!-- Scroll Progress -->
+<div id="scrollProg"></div>
+
+<!-- Navigation -->
+<nav id="nav">
+  <a class="nav__logo" href="index.html" aria-label="UCL India">
+    <img src="images.jpeg" alt="UCL India" class="nav__logo-img"/>
+  </a>
+  <ul class="nav__links" id="navLinks" role="list">
+    <li class="nav__item">
+      <a class="nav__link" href="#brands">Brands <svg class="nav__caret" viewBox="0 0 10 6" fill="none"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="nav__dropdown" role="menu">
+        <a class="nav__dd-link" href="brands/agaro.html" role="menuitem"><span class="nav__dd-dot" style="background:#00AEEF"></span><span class="nav__dd-info"><span class="nav__dd-name">AGARO</span><span class="nav__dd-cat">Home Appliances &amp; Personal Care</span></span></a>
+        <a class="nav__dd-link" href="brands/luvlap.html" role="menuitem"><span class="nav__dd-dot" style="background:#C8101A"></span><span class="nav__dd-info"><span class="nav__dd-name">LuvLap</span><span class="nav__dd-cat">Baby &amp; Toddler Products</span></span></a>
+        <a class="nav__dd-link" href="brands/disano.html" role="menuitem"><span class="nav__dd-dot" style="background:#2E6B31"></span><span class="nav__dd-info"><span class="nav__dd-name">DiSano</span><span class="nav__dd-cat">Healthy Food &amp; Nutrition</span></span></a>
+        <a class="nav__dd-link" href="brands/karein.html" role="menuitem"><span class="nav__dd-dot" style="background:#163B72"></span><span class="nav__dd-info"><span class="nav__dd-name">KareIn</span><span class="nav__dd-cat">Adult Incontinence Care</span></span></a>
+        <a class="nav__dd-link" href="brands/evereve.html" role="menuitem"><span class="nav__dd-dot" style="background:#C41079"></span><span class="nav__dd-info"><span class="nav__dd-name">evereve</span><span class="nav__dd-cat">Feminine Hygiene &amp; Wellness</span></span></a>
+      </div>
+    </li>
+    <li><a class="nav__link" href="about.html">About</a></li>
+    <li><a class="nav__link" href="team.html">Team</a></li>
+    <li><a class="nav__link" href="csr.html">CSR</a></li>
+    <li><a class="nav__link" href="careers.html">Careers</a></li>
+    <li><a class="nav__link" href="alliances.html">Alliances</a></li>
+    <li><a class="nav__link" href="annual-returns.html">Returns</a></li>
+    <li><a class="nav__link nav__link--cta" href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav__burger" id="navBurger" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section id="hero" class="hero">
+  <canvas id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="hero__bg">
+    <div class="hero__orb hero__orb--1"></div>
+    <div class="hero__orb hero__orb--2"></div>
+    <div class="hero__orb hero__orb--3"></div>
+    <div class="hero__grid"></div>
+  </div>
+  <div class="hero__content">
+    <p class="hero__eyebrow">Universal Corporation Limited</p>
+    <h1 class="hero__h1">
+      <span class="reveal-line">Building India's</span>
+      <span class="reveal-line">Most Loved</span>
+      <span class="reveal-line hero__accent">Consumer Brands.</span>
+    </h1>
+    <p class="hero__sub reveal-fade">Five distinct brands. One unwavering commitment to quality.</p>
+    <div class="hero__brands reveal-fade">
+      <a class="hbrand mag-btn" href="brands/agaro.html">
+        <svg viewBox="0 0 90 22" xmlns="http://www.w3.org/2000/svg"><text x="0" y="18" font-family="'Arial Black',sans-serif" font-weight="900" font-size="20" fill="#1A1A1A" letter-spacing="-0.5">AGARO</text></svg>
+      </a>
+      <a class="hbrand mag-btn" href="brands/luvlap.html">
+        <svg viewBox="0 0 90 26" xmlns="http://www.w3.org/2000/svg">
+          <rect x="0" y="1" width="90" height="24" rx="5" fill="#E31E24"/>
+          <text x="7" y="18" font-family="Inter,sans-serif" font-weight="800" font-size="14" fill="white">LuvLap</text>
+          <path d="M72 7 C72 5.5,73 4.5,74.5 6 C76 4.5,77 5.5,77 7 C77 9,74.5 11,74.5 11C74.5 11,72 9,72 7Z" fill="white"/>
+        </svg>
+      </a>
+      <a class="hbrand mag-btn" href="brands/disano.html">
+        <svg viewBox="0 0 90 26" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="20" font-family="Inter,sans-serif" font-weight="300" font-size="20" fill="#3D2B1F">Di</text>
+          <text x="22" y="20" font-family="Inter,sans-serif" font-weight="800" font-size="20" fill="#3D2B1F">Sano</text>
+          <circle cx="84" cy="12" r="3" fill="#C8D400"/>
+        </svg>
+      </a>
+      <a class="hbrand mag-btn" href="brands/karein.html">
+        <svg viewBox="0 0 90 26" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="45" cy="13" rx="44" ry="13" fill="#1E3A6E"/>
+          <text x="8" y="17" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="13" fill="white">Kare</text>
+          <circle cx="60" cy="13" r="10" fill="white"/>
+          <text x="55" y="17" font-family="Inter,sans-serif" font-weight="700" font-size="9" fill="#1E3A6E">In</text>
+        </svg>
+      </a>
+      <a class="hbrand mag-btn" href="brands/evereve.html">
+        <svg viewBox="0 0 90 26" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="45" cy="13" rx="44" ry="12" fill="#7A4F8A"/>
+          <line x1="3" y1="13" x2="12" y2="13" stroke="white" stroke-width="1.5"/>
+          <text x="16" y="17" font-family="Inter,sans-serif" font-weight="400" font-size="11" fill="white" letter-spacing="0.5">evereve</text>
+          <line x1="73" y1="13" x2="85" y2="13" stroke="white" stroke-width="1.5"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+  <a class="hero__scroll" href="#brands" aria-label="Scroll">
+    <span class="hero__scroll-line"></span>
+  </a>
+</section>
+
+<!-- ══ BRAND CARDS ══ -->
+<section id="brands" class="brands-section">
+  <div class="container">
+    <div class="brands-section__intro">
+      <p class="section-eyebrow reveal-up">Our Portfolio</p>
+      <h2 class="section-title reveal-up" style="--d:40ms">Five Brands.<br>One Vision.</h2>
+      <p class="reveal-up" style="--d:80ms">From baby's first stroller to every woman's daily care — UCL builds brands that make everyday Indian life better.</p>
+    </div>
+    <div class="brand-cards">
+      <a class="brand-card brand-card--agaro reveal-up mag-btn" href="brands/agaro.html" style="--d:0ms">
+        <span class="brand-card__num">01</span>
+        <div class="brand-card__body">
+          <span class="brand-card__tag">Home Appliances &amp; Personal Care</span>
+          <p class="brand-card__name">AGARO</p>
+          <p class="brand-card__tagline">500+ innovative products for modern Indian living.</p>
+          <span class="brand-card__cta">Explore <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </a>
+      <a class="brand-card brand-card--luvlap reveal-up mag-btn" href="brands/luvlap.html" style="--d:40ms">
+        <span class="brand-card__num">02</span>
+        <div class="brand-card__body">
+          <span class="brand-card__tag">Baby &amp; Toddler Products</span>
+          <p class="brand-card__name">LuvLap</p>
+          <p class="brand-card__tagline">India's #1 baby brand, trusted by 2M+ families.</p>
+          <span class="brand-card__cta">Explore <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </a>
+      <a class="brand-card brand-card--disano reveal-up mag-btn" href="brands/disano.html" style="--d:80ms">
+        <span class="brand-card__num">03</span>
+        <div class="brand-card__body">
+          <span class="brand-card__tag">Healthy Food &amp; Nutrition</span>
+          <p class="brand-card__name">DiSano</p>
+          <p class="brand-card__tagline">200+ clean, natural products from farm to table.</p>
+          <span class="brand-card__cta">Explore <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </a>
+      <a class="brand-card brand-card--karein reveal-up mag-btn" href="brands/karein.html" style="--d:120ms">
+        <span class="brand-card__num">04</span>
+        <div class="brand-card__body">
+          <span class="brand-card__tag">Adult Incontinence Care</span>
+          <p class="brand-card__name">KareIn</p>
+          <p class="brand-card__tagline">Dignity-first care with 8-hour protection.</p>
+          <span class="brand-card__cta">Explore <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </a>
+      <a class="brand-card brand-card--evereve reveal-up mag-btn" href="brands/evereve.html" style="--d:160ms">
+        <span class="brand-card__num">05</span>
+        <div class="brand-card__body">
+          <span class="brand-card__tag">Feminine Hygiene &amp; Wellness</span>
+          <p class="brand-card__name">evereve</p>
+          <p class="brand-card__tagline">Safe, affordable period care for every Indian woman.</p>
+          <span class="brand-card__cta">Explore <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ STATS STRIP ══ -->
+<section class="stats-strip">
+  <div class="stats-strip__inner">
+    <div class="stats-strip__cell reveal-up" style="--d:0ms">
+      <span class="stats-num">5</span>
+      <span class="stats-lbl">Consumer Brands</span>
+    </div>
+    <div class="stats-strip__cell reveal-up" style="--d:40ms">
+      <span class="stats-num">14M+</span>
+      <span class="stats-lbl">Families Served</span>
+    </div>
+    <div class="stats-strip__cell reveal-up" style="--d:80ms">
+      <span class="stats-num">₹550Cr+</span>
+      <span class="stats-lbl">FY2024 Revenue</span>
+    </div>
+    <div class="stats-strip__cell reveal-up" style="--d:120ms">
+      <span class="stats-num">28</span>
+      <span class="stats-lbl">States Covered</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTACT ══ -->
+<section id="contact" class="contact-section">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info reveal-up">
+        <p class="section-eyebrow">Get in touch</p>
+        <h2>Let's Build<br>Something<br><em>Great Together.</em></h2>
+        <div class="cinfo-details">
+          <div><strong>Registered Office</strong><p>Universal Corporation Ltd, New Delhi, India</p></div>
+          <div><strong>Business Enquiries</strong><p>info@uclindia.in</p></div>
+          <div><strong>Careers</strong><p>careers@uclindia.in</p></div>
+        </div>
+      </div>
+      <div class="contact-form-wrap reveal-up" style="--d:60ms">
+        <form id="cform" novalidate>
+          <div class="cfield">
+            <label for="cf-name">Full Name</label>
+            <input id="cf-name" name="name" type="text" placeholder="Your name" required autocomplete="name"/>
+            <span class="cfield__err">Please enter your name</span>
+          </div>
+          <div class="cfield">
+            <label for="cf-email">Email</label>
+            <input id="cf-email" name="email" type="email" placeholder="you@company.com" required autocomplete="email"/>
+            <span class="cfield__err">Please enter a valid email</span>
+          </div>
+          <div class="cfield">
+            <label for="cf-subject">Subject</label>
+            <select id="cf-subject" name="subject" required>
+              <option value="">Select enquiry type</option>
+              <option>Partnership / Distribution</option>
+              <option>Investor Relations</option>
+              <option>Media &amp; PR</option>
+              <option>Careers</option>
+              <option>General</option>
+            </select>
+            <span class="cfield__err">Please select a subject</span>
+          </div>
+          <div class="cfield">
+            <label for="cf-msg">Message</label>
+            <textarea id="cf-msg" name="message" rows="4" placeholder="Tell us about your enquiry…" required minlength="20"></textarea>
+            <span class="cfield__err">Minimum 20 characters</span>
+          </div>
+          <button type="submit" class="btn-submit mag-btn">
+            <span class="btxt">Send Message</span>
+            <span class="bload" hidden>Sending…</span>
+          </button>
+          <div id="cformOk" hidden>
+            <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="#16a34a" stroke-width="1.5"/><path d="M6 10l3 3 5-5" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round"/></svg>
+            Message sent! We'll be in touch soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <img src="images.jpeg" alt="UCL India" class="footer__logo-img"/>
+        <p>Building India's most loved consumer brands since 1998.</p>
+        <p class="footer__cin">CIN: U51109DL1998PLC093726</p>
+      </div>
+      <div class="footer__links">
+        <h5>Our Brands</h5>
+        <ul>
+          <li><a href="brands/agaro.html">AGARO</a></li>
+          <li><a href="brands/luvlap.html">LuvLap</a></li>
+          <li><a href="brands/disano.html">DiSano</a></li>
+          <li><a href="brands/karein.html">KareIn</a></li>
+          <li><a href="brands/evereve.html">evereve</a></li>
+        </ul>
+      </div>
+      <div class="footer__links">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="team.html">Our Team</a></li>
+          <li><a href="csr.html">CSR</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="alliances.html">Alliances</a></li>
+          <li><a href="annual-returns.html">Annual Returns</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 Universal Corporation Limited. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="Back to top">
+  <svg viewBox="0 0 20 20" fill="none" width="18"><path d="M10 15V5M5 10l5-5 5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+</body>
+</html>
